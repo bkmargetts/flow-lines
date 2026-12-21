@@ -94,7 +94,7 @@ liquid region to mud).
 
 - Page: 297 × 297 mm square (fits A3), orientation n/a, 15 mm margin;
   the diamond spans 267 mm tip to tip.
-- Pen: 0.7 mm (Posca PC-1MR) on every layer; previews drawn at 0.7 mm.
+- Pens: 0.7 mm Posca PC-1MR on layers 1, 3, 4; ~1 mm Molotow EF on layer 2. SVGs and previews are drawn at 0.7 mm.
 - Strokes: 973 / 923 / 990 / 957; pen-down ink ≈ 6.4 / 5.8 / 6.4 / 5.8 m.
   Strokes are reordered (`orderPlot`), never chained, so each domino run
   stays a crisp, separately capped rule.
