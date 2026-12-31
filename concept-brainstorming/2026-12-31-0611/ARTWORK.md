@@ -85,8 +85,8 @@ right way for a left-hand seat, and a left wingtip carries a red light, plotted 
 the pink pen. Each town's streets shrink with distance, while the lamps are spaced by
 eye on the page so that they never fuse.
 
-The fireworks are drawn many times too big; at true scale the near ones would be a few
-millimetres across and the far ones invisible. The river is invented. Real ones like it
+The fireworks are drawn several times too big; at true scale the near ones would be a
+few millimetres across and the far ones barely a speck. The river is invented. Real ones like it
 exist: the Guadiana, between Spain and Portugal, has an hour's difference between its
 banks.
 
